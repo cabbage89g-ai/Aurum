@@ -1,0 +1,6 @@
+{
+  "name": "Isle of Aurum — 3D Asset Studio",
+  "description": "Three realistic, walkable 3D location packs for Isle of Aurum with embedded PBR GLB downloads, collision meshes, hideable roofs, and fresh-scene verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
